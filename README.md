@@ -9,7 +9,7 @@
 <p align="center">A React workspace and FastAPI service for redrawing PNG and JPEG artwork as editable SVG with Baidu Unlimited-SVG.</p>
 
 <p align="center">
-  <a href="https://ocrmatrix.com/templates/vector-studio?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=vector_studio_showcase"><img src="https://img.shields.io/badge/OCR%20Matrix-View%20starter%20kit-6d3cf0?style=for-the-badge" alt="View the starter kit on OCR Matrix"></a>
+  <a href="https://ocrmatrix.com/templates/vector-studio?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=vector_studio_showcase"><img src="https://img.shields.io/badge/OCR%20Matrix-Buy%20for%20US%249-6d3cf0?style=for-the-badge" alt="Buy the starter kit for US$9 on OCR Matrix"></a>
   <a href="https://huggingface.co/spaces/akhaliq/Unlimited-SVG-ZeroGPU"><img src="https://img.shields.io/badge/Hugging%20Face-Try%20the%20model-f5b942?style=for-the-badge" alt="Try the model on Hugging Face"></a>
 </p>
 
@@ -50,9 +50,9 @@ The local setup targets Linux and a BF16-capable NVIDIA GPU with compatible CUDA
 
 ## Availability
 
-This GitHub repository is a product showcase. The application source kit will be distributed through OCR Matrix when purchasing opens. See the official listing for the current availability and release details.
+Vector Studio v1.0.0 is available for **US$9 one-time**. Buy through OCR Matrix and download the React and FastAPI source, setup guide, sample images and commercial licence through Gumroad. This repository remains a showcase and contains no application source.
 
-**[View Vector Studio on OCR Matrix →](https://ocrmatrix.com/templates/vector-studio?utm_source=github&utm_medium=referral&utm_campaign=vector_studio_showcase)**
+**[Buy Vector Studio on OCR Matrix →](https://ocrmatrix.com/templates/vector-studio?utm_source=github&utm_medium=referral&utm_campaign=vector_studio_showcase)**
 
 ## Model and sample credits
 
